@@ -1,0 +1,794 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<title>Beastnode — IoT Components, Project Kits &amp; Guidance in Suchitra, Hyderabad</title>
+<meta name="description" content="Beastnode Suchitra Store: ESP32, NodeMCU, Arduino, sensors and project kits delivered in ~20 minutes across Suchitra, Kompally, Jeedimetla, Petbasheerabad, Dulapally and Medchal Road. Inaugural offer: 25% OFF Premium project guidance — ₹1,099 (was ₹1,499), 7 days only till 31 Dec. Order on WhatsApp +91 99088 38041.">
+<link rel="canonical" href="https://beastnode.in/">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Beastnode">
+<meta property="og:title" content="Beastnode — Components. Kits. Guidance. Delivered fast.">
+<meta property="og:description" content="IoT components, project kits and project guidance from Suchitra Store, Hyderabad. Inaugural offer: 25% OFF Premium guidance — ₹1,099 for 7 days only, till 31 Dec. ~20 min delivery, free above ₹299. Order on WhatsApp +91 99088 38041.">
+<meta property="og:url" content="https://beastnode.in/">
+<meta property="og:image" content="https://beastnode.in/assets/beastnode-logo.jpg">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0b1116">
+<link rel="icon" href="data:image/jpeg;base64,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">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Store","name":"Beastnode — Suchitra Store","slogan":"Components. Kits. Guidance. Delivered fast.","url":"https://beastnode.in/","telephone":"+91-99088-38041","address":{"@type":"PostalAddress","addressLocality":"Suchitra, Hyderabad","addressRegion":"Telangana","addressCountry":"IN"},"areaServed":["Suchitra","Kompally","Jeedimetla","Petbasheerabad","Dulapally","Medchal Road"],"currenciesAccepted":"INR","paymentAccepted":"UPI, Cash on Delivery"}
+</script>
+<style>
+:root{
+  --bg:#0b1116;--bg2:#0e161d;--card:#121d26;--card2:#16242f;--line:#223544;
+  --ink:#eef6f2;--mut:#9db4ae;--dim:#6f8a84;
+  --lime:#a6e22e;--cyan:#22d3c5;--grad:linear-gradient(92deg,var(--lime),var(--cyan));
+  --wa:#25d366;--amber:#f5c542;--red:#ff7a6b;
+  --r:18px;--max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));}
+img{max-width:100%;display:block}
+a{color:var(--cyan)}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--cyan);outline-offset:2px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 18px}
+.grad-text{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+
+/* top strip + header */
+.strip{background:var(--grad);color:#07130c;font-size:.92rem;font-weight:650;text-align:center;padding:10px 14px;line-height:1.45}
+.strip b{font-weight:880}
+.strip .was{text-decoration:line-through;opacity:.65;font-weight:650}
+.strip a{color:#07130c;font-weight:880;text-underline-offset:3px}
+header{position:sticky;top:0;z-index:40;background:rgba(11,17,22,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.hbar{display:flex;align-items:center;gap:14px;padding:10px 0}
+.brand{display:flex;align-items:center;gap:11px;text-decoration:none;color:var(--ink);min-height:44px}
+.brand img{width:44px;height:44px;border-radius:12px}
+.brand .bn{font-weight:800;font-size:1.28rem;letter-spacing:-.02em;line-height:1.05}
+.brand .bt{color:var(--mut);font-size:.78rem}
+nav.main{display:flex;gap:4px;margin-left:auto}
+nav.main a{color:var(--mut);text-decoration:none;font-weight:600;font-size:.95rem;padding:10px 12px;border-radius:10px;min-height:40px;display:flex;align-items:center}
+nav.main a:hover{color:var(--ink);background:var(--card)}
+.hbtns{display:flex;gap:9px;margin-left:auto;align-items:center}
+nav.main+.hbtns{margin-left:8px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:999px;
+  padding:12px 20px;min-height:46px;font-weight:750;text-decoration:none;font-size:.98rem;transition:transform .12s,filter .12s}
+.btn:active{transform:scale(.98)}
+.btn-grad{background:var(--grad);color:#07130c}
+.btn-grad:hover{filter:brightness(1.07)}
+.btn-wa{background:var(--wa);color:#062b16}
+.btn-ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.btn-ghost:hover{border-color:var(--cyan)}
+.btn-sm{padding:9px 16px;min-height:40px;font-size:.92rem}
+.cartbtn{position:relative;background:var(--card);border:1px solid var(--line);color:var(--ink);
+  width:46px;height:46px;border-radius:999px;display:grid;place-items:center}
+.cartbtn svg{width:21px;height:21px}
+.cartcount{position:absolute;top:-5px;right:-5px;background:var(--lime);color:#07130c;font-size:.72rem;
+  font-weight:800;min-width:21px;height:21px;border-radius:999px;display:grid;place-items:center;padding:0 5px}
+.cartcount[hidden]{display:none}
+
+/* hero */
+.hero{position:relative;overflow:hidden;background:
+  radial-gradient(700px 380px at 85% -10%,rgba(34,211,197,.16),transparent 60%),
+  radial-gradient(600px 340px at 0% 110%,rgba(166,226,46,.12),transparent 60%),var(--bg2)}
+.hero .wrap{padding:52px 18px 44px}
+.pill{display:inline-flex;align-items:center;gap:8px;border:1px solid #2c4a3a;background:#12241b;color:#b9e986;
+  border-radius:999px;padding:7px 14px;font-size:.86rem;font-weight:650}
+.dot{width:9px;height:9px;border-radius:50%;background:var(--lime);box-shadow:0 0 0 4px rgba(166,226,46,.18)}
+h1{font-size:clamp(2.1rem,6vw,3.6rem);line-height:1.06;letter-spacing:-.025em;margin:20px 0 14px;max-width:15ch}
+.lede{color:var(--mut);font-size:1.1rem;max-width:56ch;margin:0 0 26px}
+.lede b{color:var(--ink)}
+.cta-row{display:flex;gap:12px;flex-wrap:wrap}
+.trust{display:flex;gap:10px;flex-wrap:wrap;margin-top:30px}
+.trust span{border:1px solid var(--line);background:rgba(18,29,38,.7);border-radius:12px;padding:9px 14px;font-size:.9rem;color:var(--mut)}
+.trust b{color:var(--ink)}
+
+/* sections */
+section{padding:52px 0 8px}
+.sec-head{display:flex;align-items:end;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:8px}
+h2{font-size:clamp(1.55rem,3.6vw,2.15rem);letter-spacing:-.02em;margin:0}
+.sec-sub{color:var(--mut);margin:6px 0 22px;max-width:62ch}
+
+/* search + filters */
+.tools{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:18px}
+.search{flex:1 1 260px;display:flex;align-items:center;gap:9px;background:var(--card);border:1px solid var(--line);
+  border-radius:999px;padding:0 16px;min-height:48px}
+.search svg{width:18px;height:18px;color:var(--dim);flex:none}
+.search input{flex:1;background:none;border:0;color:var(--ink);font:inherit;min-height:46px;outline:none;min-width:0}
+.search input::placeholder{color:var(--dim)}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chip{background:var(--card);border:1px solid var(--line);color:var(--mut);border-radius:999px;
+  padding:9px 15px;min-height:40px;font-weight:650;font-size:.9rem}
+.chip[aria-pressed="true"]{background:var(--grad);color:#07130c;border-color:transparent}
+
+/* product grid */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column}
+.card .ph{background:#fff;aspect-ratio:1/1;position:relative;cursor:pointer;border:0;padding:0;width:100%}
+.card .ph img{width:100%;height:100%;object-fit:cover}
+.save{position:absolute;top:10px;left:10px;background:#0b1116;color:var(--lime);font-size:.76rem;font-weight:800;
+  border-radius:999px;padding:4px 10px}
+.card .bd{padding:15px 16px 16px;display:flex;flex-direction:column;gap:6px;flex:1}
+.cat{color:var(--cyan);font-size:.76rem;font-weight:750;letter-spacing:.06em;text-transform:uppercase}
+.card h3{margin:0;font-size:1.02rem;line-height:1.3}
+.blurb{color:var(--mut);font-size:.9rem;margin:0;flex:1}
+.meta{display:flex;gap:8px;flex-wrap:wrap;font-size:.8rem;color:var(--dim)}
+.meta span{border:1px solid var(--line);border-radius:999px;padding:2px 9px}
+.meta .star{color:var(--amber);border-color:#4a3d16}
+.price-row{display:flex;align-items:baseline;gap:9px;margin-top:6px}
+.price{font-size:1.3rem;font-weight:850}
+.mrp{color:var(--dim);text-decoration:line-through;font-size:.92rem}
+.card .actions{display:flex;gap:9px;margin-top:10px}
+.card .actions .btn{flex:1}
+.stepper{display:flex;align-items:center;gap:2px;background:var(--card2);border:1px solid var(--line);border-radius:999px;overflow:hidden}
+.stepper button{width:40px;height:44px;background:none;border:0;color:var(--ink);font-size:1.15rem;font-weight:700}
+.stepper .q{min-width:26px;text-align:center;font-weight:800}
+.empty{border:1px dashed var(--line);border-radius:var(--r);padding:36px 20px;text-align:center;color:var(--mut)}
+
+/* kits */
+.kits{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+.kit{background:linear-gradient(180deg,var(--card2),var(--card));border:1px solid var(--line);border-radius:var(--r);padding:20px;display:flex;flex-direction:column}
+.kit h3{margin:0 0 4px;font-size:1.18rem}
+.kit .tag{color:var(--mut);font-size:.93rem;margin:0 0 14px}
+.thumbs{display:flex;gap:8px;margin-bottom:14px}
+.thumbs img{width:58px;height:58px;object-fit:cover;border-radius:12px;background:#fff}
+.kit ul{list-style:none;margin:0 0 16px;padding:0;color:var(--mut);font-size:.92rem;display:grid;gap:5px}
+.kit ul li{display:flex;justify-content:space-between;gap:12px}
+.kit ul b{color:var(--ink);font-weight:650}
+.kit .price-row{margin-top:auto}
+.kit .actions{display:grid;gap:9px;margin-top:12px}
+.bundle-note{color:var(--dim);font-size:.83rem;text-align:center;margin:0}
+
+/* guidance */
+.guides{display:grid;grid-template-columns:minmax(290px,560px);justify-content:center;gap:16px;align-items:stretch}
+.guide{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px;display:flex;flex-direction:column;position:relative}
+.guide.pop{border-color:#3d6b2e;background:linear-gradient(180deg,#16281c,var(--card))}
+.pop-tag{position:absolute;top:-13px;left:20px;background:var(--grad);color:#07130c;font-size:.76rem;font-weight:850;
+  border-radius:999px;padding:4px 12px}
+.guide h3{margin:2px 0 2px;font-size:1.15rem}
+.guide .tag{color:var(--cyan);font-weight:650;font-size:.93rem;margin:0 0 12px}
+.guide .gprice{font-size:2.15rem;font-weight:880;letter-spacing:-.02em;line-height:1.1}
+.gprice-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:4px 0 2px}
+.gwas{color:var(--dim);text-decoration:line-through;font-size:1.15rem;font-weight:650}
+.save-pill{background:var(--lime);color:#07130c;font-size:.8rem;font-weight:850;border-radius:999px;padding:4px 11px}
+.offer-note{border:1px solid #3d6b2e;background:#14251a;color:#cdeeb4;border-radius:12px;
+  padding:11px 14px;font-size:.92rem;margin:0 0 14px}
+.offer-note b{color:var(--lime)}
+.guide .dur{color:var(--dim);font-size:.88rem;margin-bottom:12px}
+.guide .who{color:var(--mut);font-size:.93rem;margin:0 0 14px}
+.guide ul{margin:0 0 20px;padding-left:19px;color:var(--mut);font-size:.93rem;display:grid;gap:6px}
+.guide .actions{margin-top:auto;display:grid;gap:9px}
+
+/* form + faq */
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:20px;align-items:start}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px}
+.panel h3{margin:0 0 6px;font-size:1.15rem}
+.panel p{color:var(--mut);margin:0 0 16px;font-size:.94rem}
+label.f{display:block;font-weight:650;font-size:.9rem;margin-bottom:12px}
+label.f span{display:block;margin-bottom:5px}
+input[type=text],input[type=tel],input[type=date],select,textarea{width:100%;background:var(--bg2);
+  border:1px solid var(--line);border-radius:12px;color:var(--ink);font:inherit;padding:11px 13px;min-height:46px}
+textarea{min-height:76px;resize:vertical}
+.frow{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+details{border:1px solid var(--line);border-radius:14px;background:var(--card);margin-bottom:10px}
+summary{cursor:pointer;font-weight:700;padding:15px 18px;min-height:48px;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";float:right;color:var(--lime);font-size:1.2rem;line-height:1}
+details[open] summary::after{content:"–"}
+details p{margin:0;padding:0 18px 16px;color:var(--mut);font-size:.95rem}
+
+/* steps + areas */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.step{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px}
+.step .n{width:38px;height:38px;border-radius:12px;background:var(--grad);color:#07130c;font-weight:880;
+  display:grid;place-items:center;margin-bottom:12px}
+.step h3{margin:0 0 5px;font-size:1.05rem}
+.step p{margin:0;color:var(--mut);font-size:.94rem}
+.areas{display:flex;gap:9px;flex-wrap:wrap;margin-top:14px}
+.areas span{border:1px solid #2c4a3a;background:#12241b;color:#cdeeb4;border-radius:999px;padding:8px 15px;font-weight:650;font-size:.92rem}
+
+/* footer */
+footer{margin-top:64px;border-top:1px solid var(--line);background:var(--bg2)}
+footer .wrap{padding:38px 18px 110px;display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:28px}
+footer h4{margin:0 0 10px;font-size:.95rem}
+footer p,footer li{color:var(--mut);font-size:.93rem}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:7px}
+footer a{color:var(--mut);text-decoration:none;display:inline-block;padding:4px 0;min-height:32px}
+footer a:hover{color:var(--ink)}
+.foot-brand{display:flex;gap:11px;align-items:center;margin-bottom:10px}
+.foot-brand img{width:42px;height:42px;border-radius:11px}
+.foot-brand b{font-size:1.15rem}
+
+/* floating WhatsApp */
+.wa-float{position:fixed;right:16px;z-index:45;display:inline-flex;align-items:center;gap:9px;background:var(--wa);
+  color:#062b16;font-weight:800;text-decoration:none;border-radius:999px;padding:13px 19px;min-height:52px;
+  box-shadow:0 10px 28px rgba(0,0,0,.45);
+  bottom:calc(16px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+.wa-float svg{width:22px;height:22px}
+
+/* cart drawer + modal */
+.scrim{position:fixed;inset:0;background:rgba(3,7,10,.66);z-index:50;opacity:0;pointer-events:none;transition:opacity .2s}
+.scrim.open{opacity:1;pointer-events:auto}
+.drawer{position:fixed;top:0;right:0;height:100dvh;width:min(430px,100vw);background:var(--bg2);z-index:60;
+  transform:translateX(105%);transition:transform .25s;display:flex;flex-direction:column;border-left:1px solid var(--line)}
+.drawer.open{transform:none}
+.drawer header{position:static;background:none;border-bottom:1px solid var(--line);padding:16px 18px;
+  display:flex;align-items:center;justify-content:space-between;backdrop-filter:none}
+.drawer h3{margin:0;font-size:1.15rem}
+.xbtn{background:var(--card);border:1px solid var(--line);color:var(--ink);width:42px;height:42px;border-radius:999px;font-size:1.05rem}
+.drawer .body{flex:1;overflow:auto;padding:16px 18px}
+.line{display:flex;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
+.line img{width:56px;height:56px;border-radius:12px;object-fit:cover;background:#fff;flex:none}
+.line .gimg{width:56px;height:56px;border-radius:12px;background:linear-gradient(140deg,#1d3a24,#12333a);
+  display:grid;place-items:center;font-size:1.3rem;flex:none}
+.line .nm{font-weight:700;font-size:.95rem;line-height:1.3}
+.line .pr{color:var(--mut);font-size:.88rem}
+.line .right{margin-left:auto;text-align:right;display:grid;gap:7px;justify-items:end}
+.line .amt{font-weight:800}
+.line .stepper button{width:34px;height:36px}
+.rm{background:none;border:0;color:var(--red);font-size:.83rem;font-weight:650;padding:4px;min-height:32px}
+.totals{padding:14px 0 4px;display:grid;gap:7px;font-size:.96rem}
+.totals .row{display:flex;justify-content:space-between;color:var(--mut)}
+.totals .row b{color:var(--ink)}
+.totals .grand{font-size:1.15rem;border-top:1px solid var(--line);padding-top:11px;margin-top:4px}
+.totals .grand b{color:var(--lime)}
+.freebar{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:11px 13px;font-size:.88rem;color:var(--mut);margin-bottom:6px}
+.freebar b{color:var(--lime)}
+.drawer .foot{padding:14px 18px calc(16px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));
+  border-top:1px solid var(--line);display:grid;gap:9px}
+.drawer .foot .btn{width:100%}
+.modal{position:fixed;inset:0;z-index:60;display:none;place-items:end center;padding:0}
+.modal.open{display:grid}
+.modal .sheet{background:var(--bg2);border:1px solid var(--line);border-radius:22px 22px 0 0;width:min(640px,100vw);
+  max-height:92dvh;overflow:auto;padding:22px}
+.modal .sheet img.hero-img{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:16px;background:#fff;margin-bottom:16px}
+.spec{width:100%;border-collapse:collapse;font-size:.93rem;margin:12px 0}
+.spec td{padding:8px 10px;border-bottom:1px solid var(--line);color:var(--mut)}
+.spec td:first-child{color:var(--ink);font-weight:650;width:38%}
+.note{background:#1d2a14;border:1px solid #3d5222;border-radius:12px;padding:12px 14px;color:#d9edb8;font-size:.92rem}
+.pins{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}
+.pins span{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.78rem;background:var(--card);
+  border:1px solid var(--line);border-radius:7px;padding:3px 8px;color:var(--cyan)}
+.toast{position:fixed;left:50%;transform:translate(-50%,80px);z-index:70;background:#e8f7d8;color:#12260a;
+  font-weight:750;border-radius:999px;padding:12px 20px;transition:transform .25s;max-width:92vw;text-align:center;
+  bottom:calc(84px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+.toast.show{transform:translate(-50%,0)}
+
+@media (max-width:860px){
+  nav.main{display:none}
+  nav.main+.hbtns{margin-left:auto}
+  .split{grid-template-columns:1fr}
+  footer .wrap{grid-template-columns:1fr;padding-bottom:120px}
+  .brand .bt{display:none}
+}
+@media (max-width:520px){
+  .grid{grid-template-columns:repeat(2,1fr);gap:11px}
+  .card .bd{padding:12px}
+  .card h3{font-size:.93rem}
+  .blurb{display:none}
+  .price{font-size:1.12rem}
+  .card .actions .btn{padding:10px 8px;font-size:.88rem}
+  .frow{grid-template-columns:1fr}
+  .hero .wrap{padding:38px 18px 34px}
+  .wa-float span{display:none}
+  .wa-float{padding:14px;border-radius:50%}
+  .hbtns .btn-wa{display:none}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *{transition:none!important}
+}
+</style>
+</head>
+<body>
+
+<div class="strip">🎉 <b>Inaugural Offer: 25% OFF</b> on Premium Guidance — <b>₹1,099</b> <span class="was">₹1,499</span> · <b>7 days only, till 31 Dec</b> · <a href="#guidance">Book now</a><br>⚡ Free delivery above <b>₹299</b> · ~20 min from Suchitra Store</div>
+
+<header>
+  <div class="wrap hbar">
+    <a class="brand" href="#top" aria-label="Beastnode home">
+      <img src="data:image/jpeg;base64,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" alt="Beastnode logo">
+      <span><span class="bn">beastnode</span><br><span class="bt">Components. Kits. Guidance.</span></span>
+    </a>
+    <nav class="main" aria-label="Sections">
+      <a href="#shop">Shop</a><a href="#kits">Kits</a><a href="#guidance">Guidance</a><a href="#faq">FAQ</a>
+    </nav>
+    <div class="hbtns">
+      <a class="btn btn-wa btn-sm" data-wa="general" href="https://wa.me/919908838041" target="_blank" rel="noopener">WhatsApp us</a>
+      <button class="cartbtn" id="openCart" aria-label="Open cart">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+        <span class="cartcount" id="cartCount" hidden>0</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+  <div class="hero">
+    <div class="wrap">
+      <span class="pill"><span class="dot"></span> Suchitra Store is open · delivering in ~20 min</span>
+      <h1>The part you need, <span class="grad-text">before your lab session starts.</span></h1>
+      <p class="lede">ESP32, NodeMCU, Arduino, sensors, motors and full project kits — picked from our <b>Suchitra Store</b> and delivered fast across Suchitra, Kompally &amp; Jeedimetla. Stuck on the project itself? <b>Premium project guidance</b> is now <b>₹1,099</b> with our <b>25% inaugural offer</b> (was ₹1,499) — <b>7 days only, till 31 Dec</b>, on WhatsApp.</p>
+      <div class="cta-row">
+        <a class="btn btn-grad" href="#shop">Shop components</a>
+        <a class="btn btn-ghost" href="#guidance">Book project guidance</a>
+      </div>
+      <div class="trust">
+        <span><b>~20 min</b> delivery</span>
+        <span><b>Free</b> above ₹299</span>
+        <span><b>25% OFF</b> guidance · till 31 Dec</span>
+        <span><b>22</b> components in stock</span>
+        <span>Pay by <b>UPI / COD</b> on WhatsApp</span>
+      </div>
+    </div>
+  </div>
+
+  <section id="shop">
+    <div class="wrap">
+      <div class="sec-head"><h2>Components</h2></div>
+      <p class="sec-sub">Real stock at Suchitra Store. Search by name or try “wifi”, “ultrasonic”, “servo”. Tap a photo for specs, pinout and wiring warnings.</p>
+      <div class="tools">
+        <label class="search">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
+          <input id="q" type="search" placeholder="Search ESP32, DHT11, motor driver…" aria-label="Search components">
+        </label>
+        <div class="chips" id="chips" role="group" aria-label="Filter by category"></div>
+      </div>
+      <div class="grid" id="grid"></div>
+      <div class="empty" id="noResults" hidden>
+        Nothing matches that search yet.<br>
+        <a data-wa="general" href="https://wa.me/919908838041" target="_blank" rel="noopener">Ask us on WhatsApp</a> — if it’s in the store, we’ll find it for you.
+      </div>
+    </div>
+  </section>
+
+  <section id="kits">
+    <div class="wrap">
+      <div class="sec-head"><h2>Project kits</h2></div>
+      <p class="sec-sub">Complete bill of materials in one tap — no missing jumper wire at 11 pm. Add the kit alone, or bundle it with Premium guidance and we’ll build it with you.</p>
+      <div class="kits" id="kitGrid"></div>
+    </div>
+  </section>
+
+  <section id="guidance">
+    <div class="wrap">
+      <div class="sec-head"><h2>Project guidance</h2></div>
+      <p class="sec-sub">🎉 <b style="color:var(--lime)">Inaugural offer — 25% OFF for 7 days only, till 31 Dec:</b> Premium guidance at ₹1,099 instead of ₹1,499. Learning support on WhatsApp/call: concepts, circuits, code walkthroughs, report &amp; PPT structure, viva prep. You build it — so you can explain every part of it.</p>
+      <div class="guides" id="guideGrid"></div>
+    </div>
+  </section>
+
+  <section id="book">
+    <div class="wrap split">
+      <div class="panel">
+        <h3>Book guidance in 30 seconds</h3>
+        <p>Fill this in and it opens WhatsApp with your booking ready to send to <b>+91 99088 38041</b>. We confirm your slot and UPI details there.</p>
+        <form id="bookForm">
+          <div class="frow">
+            <label class="f"><span>Your name</span><input type="text" id="bkName" placeholder="e.g. Priya" autocomplete="name"></label>
+            <label class="f"><span>Package</span>
+              <select id="bkPkg">
+                <option value="guidance-premium" selected>Premium · ₹1,099 (25% OFF inaugural offer)</option>
+              </select>
+            </label>
+          </div>
+          <label class="f"><span>Project topic</span><input type="text" id="bkTopic" placeholder="e.g. ESP32 smart home with relay + DHT11"></label>
+          <label class="f"><span>Deadline</span><input type="date" id="bkDeadline"></label>
+          <button class="btn btn-wa" type="submit" style="width:100%">Send booking on WhatsApp</button>
+        </form>
+      </div>
+      <div id="faq">
+        <h3 style="margin:4px 0 14px;font-size:1.25rem">Guidance FAQ</h3>
+        <div id="faqList"></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="how">
+    <div class="wrap">
+      <div class="sec-head"><h2>How ordering works</h2></div>
+      <p class="sec-sub">No account, no app. Your cart goes straight to our WhatsApp.</p>
+      <div class="steps">
+        <div class="step"><div class="n">1</div><h3>Add parts or a kit</h3><p>Pick components, a full project kit, or add guidance. Free delivery kicks in above ₹299.</p></div>
+        <div class="step"><div class="n">2</div><h3>Send order on WhatsApp</h3><p>Your cart, total and delivery area are prefilled. We confirm availability and UPI/COD payment on chat.</p></div>
+        <div class="step"><div class="n">3</div><h3>Delivered in ~20 min</h3><p>Picked at Suchitra Store and delivered across our zone. Guidance sessions happen on WhatsApp/call.</p></div>
+      </div>
+      <div class="areas" aria-label="Delivery areas">
+        <span>Suchitra Circle</span><span>Kompally</span><span>Jeedimetla</span>
+        <span>Petbasheerabad</span><span>Dulapally</span><span>Medchal Road</span>
+      </div>
+      <p style="color:var(--mut);margin-top:14px">Outside the zone? <a data-wa="general" href="https://wa.me/919908838041" target="_blank" rel="noopener">Message us</a> — pickup from Suchitra Store and courier options are possible.</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <div class="foot-brand"><img src="data:image/jpeg;base64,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" alt="Beastnode logo"><b>beastnode</b></div>
+      <p>Components. Kits. Guidance. Delivered fast.<br>Suchitra Store, Hyderabad.</p>
+    </div>
+    <div>
+      <h4>Shop</h4>
+      <ul>
+        <li><a href="#shop">Components</a></li>
+        <li><a href="#kits">Project kits</a></li>
+        <li><a href="#guidance">Project guidance</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <ul>
+        <li><a data-wa="general" href="https://wa.me/919908838041" target="_blank" rel="noopener">WhatsApp: +91 99088 38041</a></li>
+        <li><a href="tel:+919908838041">Call: +91 99088 38041</a></li>
+        <li><a href="https://beastnode.in/">beastnode.in</a></li>
+      </ul>
+      <p>Delivery ~20 min in Suchitra · Kompally · Jeedimetla · Petbasheerabad · Dulapally · Medchal Road. Free above ₹299, else ₹25.</p>
+    </div>
+  </div>
+</footer>
+
+<a class="wa-float" data-wa="general" href="https://wa.me/919908838041" target="_blank" rel="noopener" aria-label="Chat with Beastnode on WhatsApp">
+  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.48-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.14-.14.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.38-.03-.53-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.9 1.22 3.1.15.2 2.11 3.22 5.1 4.51.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.58-.09 1.76-.72 2.01-1.42.25-.7.25-1.29.17-1.42-.07-.13-.27-.2-.57-.35ZM12.04 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 1 1 8.38 4.63Zm0-21.79C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.9 11.9 0 0 0 5.68 1.45h.01c6.54 0 11.88-5.34 11.88-11.9C23.92 5.35 18.59 0 12.04 0Z"/></svg>
+  <span>Chat on WhatsApp</span>
+</a>
+
+<div class="scrim" id="scrim"></div>
+
+<aside class="drawer" id="cartDrawer" aria-label="Cart" aria-hidden="true">
+  <header><h3>Your cart</h3><button class="xbtn" id="closeCart" aria-label="Close cart">✕</button></header>
+  <div class="body">
+    <div id="cartLines"></div>
+    <div id="cartEmpty" class="empty">Your cart is empty.<br><a href="#shop" id="emptyShop">Browse components</a> or <a href="#kits" id="emptyKits">grab a project kit</a>.</div>
+    <div id="cartSummary" hidden>
+      <div class="freebar" id="freeBar"></div>
+      <div class="totals">
+        <div class="row"><span>Subtotal</span><b id="tSub">₹0</b></div>
+        <div class="row"><span>Delivery</span><b id="tDel">—</b></div>
+        <div class="row grand"><span>Total</span><b id="tGrand">₹0</b></div>
+      </div>
+      <p style="color:var(--dim);font-size:.86rem">Guidance has no delivery fee. Pay by UPI or COD after we confirm on WhatsApp.</p>
+      <div class="frow">
+        <label class="f"><span>Name</span><input type="text" id="ordName" placeholder="Your name" autocomplete="name"></label>
+        <label class="f"><span>Phone</span><input type="tel" id="ordPhone" placeholder="10-digit mobile" autocomplete="tel"></label>
+      </div>
+      <label class="f"><span>Delivery area</span>
+        <select id="ordArea">
+          <option>Suchitra Circle</option><option>Kompally</option><option>Jeedimetla</option>
+          <option>Petbasheerabad</option><option>Dulapally</option><option>Medchal Road</option>
+          <option>Pickup from Suchitra Store</option><option>Other (ask on WhatsApp)</option>
+        </select>
+      </label>
+      <label class="f"><span>Address / landmark</span><textarea id="ordAddr" placeholder="Hostel / street / landmark"></textarea></label>
+    </div>
+  </div>
+  <div class="foot" id="cartFoot" hidden>
+    <button class="btn btn-wa" id="sendOrder">Send order on WhatsApp</button>
+    <button class="btn btn-ghost btn-sm" id="clearCart">Clear cart</button>
+  </div>
+</aside>
+
+<div class="modal" id="productModal" role="dialog" aria-modal="true" aria-label="Product details">
+  <div class="sheet" id="modalSheet"></div>
+</div>
+
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+"use strict";
+var WA = "919908838041";
+function waLink(msg){ return "https://wa.me/" + WA + "?text=" + encodeURIComponent(msg); }
+function inr(n){ return "₹" + n.toLocaleString("en-IN"); }
+function esc(s){ return String(s).replace(/[&<>"']/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]; }); }
+
+var PRODUCTS = [{"id": "esp32-devkit", "sku": "MCU-ESP32-30P", "name": "ESP32 DevKit V1 (30-pin)", "category": "Boards", "price": 449, "mrp": 599, "voltage": "3.3V logic", "aliases": "esp32 wifi bluetooth iot board wroom", "blurb": "Dual-core Wi-Fi + Bluetooth board for IoT projects. USB-C powered, breadboard friendly.", "compatibility": "3.3V logic — do NOT feed 5V into GPIO pins. Use a level shifter with 5V sensors.", "specs": [["Chip", "ESP32-WROOM-32"], ["Clock", "240 MHz dual-core"], ["Flash", "4 MB"], ["GPIO", "30 pins, ADC/DAC/PWM"], ["Power", "USB-C 5V / VIN 5–12V"]], "pinout": ["3V3", "GND", "GPIO13", "GPIO12", "GPIO14", "GPIO27", "GPIO26", "GPIO25", "GPIO33", "GPIO32", "GPIO35", "GPIO34", "VN", "VP", "EN"], "rating": 4.8}, {"id": "nodemcu-esp8266", "sku": "MCU-ESP8266-NM", "name": "NodeMCU ESP8266 Wi-Fi Module", "category": "Boards", "price": 329, "mrp": 449, "voltage": "3.3V logic", "aliases": "nodemcu esp8266 wifi module esp-12e iot", "blurb": "The classic Wi-Fi module board. Perfect for first IoT builds and sensor nodes.", "compatibility": "3.3V logic. GPIO pins are not 5V tolerant; power sensors from the 3V3 pin (max 500mA).", "specs": [["Chip", "ESP-12E (ESP8266)"], ["Clock", "80/160 MHz"], ["Flash", "4 MB"], ["GPIO", "11 digital, 1 analog"], ["Power", "Micro-USB 5V"]], "pinout": ["3V3", "GND", "D0/GPIO16", "D1/GPIO5", "D2/GPIO4", "D3/GPIO0", "D4/GPIO2", "D5/GPIO14", "D6/GPIO12", "D7/GPIO13", "D8/GPIO15", "A0"], "rating": 4.7}, {"id": "arduino-uno", "sku": "MCU-UNO-R3", "name": "Arduino Uno R3 (ATmega328P)", "category": "Boards", "price": 549, "mrp": 749, "voltage": "5V logic", "aliases": "arduino uno atmega328p avr board", "blurb": "The beginner standard. Huge shield ecosystem, 5V logic, works with almost every tutorial.", "compatibility": "5V logic — pairs directly with HC-SR04, L298N and most 5V modules. Not 3.3V-safe in reverse.", "specs": [["Chip", "ATmega328P"], ["Clock", "16 MHz"], ["Flash", "32 KB"], ["GPIO", "14 digital, 6 analog"], ["Power", "USB-B / barrel 7–12V"]], "pinout": ["5V", "3V3", "GND", "A0–A5", "D2–D13", "TX/RX", "SDA/SCL", "VIN", "RESET"], "rating": 4.9}, {"id": "arduino-nano", "sku": "MCU-NANO-V3", "name": "Arduino Nano V3 (CH340)", "category": "Boards", "price": 299, "mrp": 399, "voltage": "5V logic", "aliases": "arduino nano atmega328p mini board", "blurb": "Uno brains in a breadboard-sized body. Ideal for robots and compact builds.", "compatibility": "5V logic. CH340 USB chip — install the CH340 driver on Windows before first upload.", "specs": [["Chip", "ATmega328P"], ["Clock", "16 MHz"], ["Flash", "32 KB"], ["GPIO", "14 digital, 8 analog"], ["Power", "Mini-USB / VIN 7–12V"]], "pinout": ["5V", "3V3", "GND", "A0–A7", "D2–D13", "TX/RX", "VIN", "RST"], "rating": 4.7}, {"id": "raspberry-pi-5", "sku": "SBC-RPI5-4GB", "name": "Raspberry Pi 5 · 4GB RAM", "category": "Boards", "price": 6450, "mrp": 6999, "voltage": "3.3V GPIO", "aliases": "raspberry pi 5 rpi sbc linux computer", "blurb": "Full Linux single-board computer for edge AI, servers, and advanced robotics.", "compatibility": "GPIO is 3.3V only. Needs a 5V/5A USB-C supply (27W) — phone chargers will throttle it.", "specs": [["CPU", "Quad-core Cortex-A76 2.4GHz"], ["RAM", "4 GB LPDDR4X"], ["Ports", "2× USB 3.0, HDMI, GbE"], ["GPIO", "40-pin header"], ["Power", "USB-C 5V/5A"]], "pinout": ["3V3", "5V", "GPIO2/SDA", "GPIO3/SCL", "GPIO4", "GND", "GPIO17", "GPIO27", "GPIO22", "GPIO10/MOSI", "GPIO9/MISO", "GPIO11/SCLK"], "rating": 4.9}, {"id": "hc-sr04", "sku": "SEN-ULTRA-SR04", "name": "HC-SR04 Ultrasonic Sensor", "category": "Sensors", "price": 99, "mrp": 149, "voltage": "5V", "aliases": "ultrasonic distance hc-sr04 sonar range", "blurb": "Measures distance 2–400 cm. The go-to for obstacle avoidance and level sensing.", "compatibility": "Runs on 5V; ECHO pin outputs 5V — use a voltage divider before connecting to ESP32/NodeMCU.", "specs": [["Range", "2–400 cm"], ["Accuracy", "±3 mm"], ["Beam angle", "15°"], ["Current", "15 mA"], ["Trigger", "10µs TTL pulse"]], "pinout": ["VCC 5V", "TRIG", "ECHO", "GND"], "rating": 4.6}, {"id": "ir-sensor", "sku": "SEN-IR-TCRT", "name": "IR Obstacle / Line Sensor Module", "category": "Sensors", "price": 79, "mrp": 119, "voltage": "3.3–5V", "aliases": "ir infrared line follower obstacle tcrt5000", "blurb": "Detects black/white lines and nearby obstacles. Adjustable sensitivity via onboard pot.", "compatibility": "Works at 3.3V and 5V, safe for ESP32 and Arduino. Digital OUT goes LOW on detection.", "specs": [["Range", "2–30 cm (adjustable)"], ["Output", "Digital HIGH/LOW"], ["LED", "Power + detect indicator"], ["Mount", "M3 hole"]], "pinout": ["VCC", "GND", "OUT"], "rating": 4.5}, {"id": "dht11", "sku": "SEN-DHT11", "name": "DHT11 Temperature & Humidity Sensor", "category": "Sensors", "price": 149, "mrp": 199, "voltage": "3.3–5V", "aliases": "dht11 temperature humidity weather sensor", "blurb": "Temperature + humidity in one module with onboard pull-up resistor. Plug and read.", "compatibility": "Safe at 3.3V and 5V. Max sampling rate 1 Hz — don't poll faster.", "specs": [["Temp range", "0–50 °C ±2 °C"], ["Humidity", "20–90% RH ±5%"], ["Interface", "Single-wire digital"], ["Sampling", "1 Hz"]], "pinout": ["VCC", "DATA", "GND"], "rating": 4.6}, {"id": "pir-hcsr501", "sku": "SEN-PIR-501", "name": "PIR Motion Sensor HC-SR501", "category": "Sensors", "price": 129, "mrp": 179, "voltage": "5V in · 3.3V out", "aliases": "pir motion sensor hc-sr501 human detection", "blurb": "Detects human motion up to 7 m. Adjustable delay and sensitivity pots on board.", "compatibility": "Power with 5V, but OUT is 3.3V — safe to read directly from ESP32/NodeMCU GPIO.", "specs": [["Range", "Up to 7 m, 120° cone"], ["Delay", "5s–5min adjustable"], ["Output", "3.3V digital"], ["Warm-up", "~60 s after power-on"]], "pinout": ["VCC 5V", "OUT", "GND"], "rating": 4.5}, {"id": "l298n", "sku": "DRV-L298N", "name": "L298N Dual H-Bridge Motor Driver", "category": "Motors & Drivers", "price": 179, "mrp": 249, "voltage": "5V logic · 6–35V motor", "aliases": "l298n motor driver h bridge dc motor", "blurb": "Drives two DC motors (or one stepper) up to 2A each with PWM speed control.", "compatibility": "Remove the 5V-EN jumper when motor supply >12V. Common GND with your board is mandatory.", "specs": [["Channels", "2 DC motors"], ["Current", "2 A per channel"], ["Motor voltage", "6–35 V"], ["Logic", "5V TTL"], ["Heatsink", "Onboard"]], "pinout": ["OUT1", "OUT2", "OUT3", "OUT4", "12V/VMS", "GND", "5V", "ENA", "IN1", "IN2", "IN3", "IN4", "ENB"], "rating": 4.7}, {"id": "bo-motor", "sku": "MOT-BO-150", "name": "BO Motor 150 RPM + Wheel", "category": "Motors & Drivers", "price": 129, "mrp": 169, "voltage": "3–12V DC", "aliases": "bo motor wheel robot dc gear motor", "blurb": "Geared DC motor with 65mm wheel. The standard drive unit for student robots.", "compatibility": "Best at 6–9V. Needs a driver (L298N) — never power directly from Arduino pins.", "specs": [["Speed", "150 RPM @ 6V"], ["Torque", "1.2 kg·cm"], ["Wheel", "65 mm rubber"], ["Shaft", "Dual, D-type"]], "pinout": ["Terminal +", "Terminal −"], "rating": 4.6}, {"id": "sg90-servo", "sku": "MOT-SG90", "name": "SG90 Micro Servo Motor", "category": "Motors & Drivers", "price": 149, "mrp": 199, "voltage": "4.8–6V", "aliases": "sg90 servo motor 9g", "blurb": "9g servo, 180° rotation. For grippers, steering, and pan-tilt mounts.", "compatibility": "Power from 5V rail, not a GPIO. Add a 470µF cap across power if your board resets.", "specs": [["Torque", "1.8 kg·cm @ 4.8V"], ["Rotation", "180°"], ["Weight", "9 g"], ["Signal", "50 Hz PWM"]], "pinout": ["Brown GND", "Red VCC 5V", "Orange Signal"], "rating": 4.6}, {"id": "breadboard-830", "sku": "PROTO-BB830", "name": "Breadboard 830 Points (MB-102)", "category": "Prototyping", "price": 129, "mrp": 179, "voltage": "—", "aliases": "breadboard mb-102 prototyping board 830", "blurb": "Solderless prototyping with dual power rails. Self-adhesive backing included.", "compatibility": "Rails are split in the middle on MB-102 — bridge them with jumpers for full-length power.", "specs": [["Tie points", "830"], ["Rails", "2× power, split centre"], ["Wire gauge", "20–29 AWG"], ["Backing", "Adhesive foam"]], "pinout": ["+ rail", "− rail", "a–e rows", "f–j rows"], "rating": 4.8}, {"id": "jumper-mm", "sku": "WIRE-JMP-MM40", "name": "Jumper Wires M-M · 40 pcs", "category": "Prototyping", "price": 79, "mrp": 119, "voltage": "—", "aliases": "jumper wires male to male dupont cables", "blurb": "20 cm male-to-male Dupont jumpers for breadboard-to-breadboard wiring.", "compatibility": "For NodeMCU/ESP32 header pins to breadboard, you want M-F instead — check the ends!", "specs": [["Count", "40 pcs, 10 colours"], ["Length", "20 cm"], ["Ends", "Male → Male"], ["Gauge", "28 AWG"]], "pinout": ["Pin header both ends"], "rating": 4.7}, {"id": "jumper-mf", "sku": "WIRE-JMP-MF40", "name": "Jumper Wires M-F · 40 pcs", "category": "Prototyping", "price": 89, "mrp": 129, "voltage": "—", "aliases": "jumper wires male to female dupont cables", "blurb": "20 cm male-to-female Dupont jumpers. The ones you need for sensor modules.", "compatibility": "Female end fits module header pins (DHT11, HC-SR04, OLED); male end goes into breadboard.", "specs": [["Count", "40 pcs, 10 colours"], ["Length", "20 cm"], ["Ends", "Male → Female"], ["Gauge", "28 AWG"]], "pinout": ["Pin → socket"], "rating": 4.7}, {"id": "lipo-1000", "sku": "PWR-LIPO-1AH", "name": "LiPo Battery 3.7V 1000mAh", "category": "Power", "price": 349, "mrp": 449, "voltage": "3.7V nominal", "aliases": "lipo battery 3.7v 1000mah rechargeable jst", "blurb": "Rechargeable lithium-polymer cell with JST-PH connector and protection circuit.", "compatibility": "Charge only with a LiPo charger (TP4056). Never short the leads; store at ~3.8V.", "specs": [["Capacity", "1000 mAh"], ["Voltage", "3.7V (4.2V full)"], ["Connector", "JST-PH 2.0"], ["Protection", "Over-charge/discharge PCB"]], "pinout": ["Red +", "Black −"], "rating": 4.5}, {"id": "cell-18650", "sku": "PWR-18650-26", "name": "18650 Li-ion Cell 2600mAh", "category": "Power", "price": 249, "mrp": 329, "voltage": "3.7V nominal", "aliases": "18650 battery cell lithium ion", "blurb": "High-drain 18650 cell for robot power packs and DIY power banks.", "compatibility": "Use a holder + BMS for packs. Two in series = 7.4V, ideal for L298N motor supply.", "specs": [["Capacity", "2600 mAh"], ["Discharge", "Up to 5A"], ["Voltage", "3.7V (4.2V full)"], ["Size", "18 × 65 mm"]], "pinout": ["Top +", "Body −"], "rating": 4.6}, {"id": "oled-096", "sku": "DSP-OLED-096", "name": "OLED Display 0.96\" I2C (SSD1306)", "category": "Displays & Modules", "price": 249, "mrp": 349, "voltage": "3.3–5V", "aliases": "oled display ssd1306 i2c screen 128x64", "blurb": "Crisp 128×64 monochrome OLED over I2C. Just two data wires.", "compatibility": "Default I2C address 0x3C. Safe at 3.3V and 5V; SDA/SCL need no level shifting on ESP32.", "specs": [["Resolution", "128 × 64"], ["Driver", "SSD1306"], ["Interface", "I2C (0x3C)"], ["Colours", "White on black"]], "pinout": ["GND", "VCC", "SCL", "SDA"], "rating": 4.8}, {"id": "relay-5v", "sku": "MOD-RELAY-5V1", "name": "5V Relay Module · 1 Channel", "category": "Displays & Modules", "price": 119, "mrp": 169, "voltage": "5V coil", "aliases": "relay module 5v switch home automation", "blurb": "Switch mains loads from a GPIO. Opto-isolated input, screw terminals.", "compatibility": "Trigger is active-LOW on most boards. ESP32 3.3V may not fully trigger — use a transistor stage if it chatters.", "specs": [["Load", "10A @ 250V AC"], ["Isolation", "Optocoupler"], ["Trigger", "Active LOW"], ["Indicator", "LED"]], "pinout": ["VCC", "GND", "IN", "COM", "NO", "NC"], "rating": 4.6}, {"id": "solder-wire", "sku": "TOOL-SOLDER-50", "name": "Solder Wire 0.8mm · 50g (60/40)", "category": "Tools & Consumables", "price": 149, "mrp": 199, "voltage": "—", "aliases": "solder wire flux core 60/40", "blurb": "Rosin-core solder that flows cleanly on header pins and perfboard.", "compatibility": "Leaded 60/40 — melts at 183 °C, easiest for beginners. Wash hands after use.", "specs": [["Diameter", "0.8 mm"], ["Alloy", "60/40 Sn/Pb"], ["Flux", "Rosin core 2%"], ["Weight", "50 g spool"]], "pinout": ["—"], "rating": 4.7}, {"id": "soldering-iron", "sku": "TOOL-IRON-25W", "name": "Soldering Iron 25W + Stand", "category": "Tools & Consumables", "price": 299, "mrp": 399, "voltage": "230V AC", "aliases": "soldering iron 25w tool kit", "blurb": "25W pencil iron with stand and sponge. Heats in ~3 minutes.", "compatibility": "230V mains tool. Tin the tip before first use; never file a plated tip.", "specs": [["Power", "25 W"], ["Tip", "Pointed, replaceable"], ["Heat-up", "~3 min"], ["Includes", "Stand + sponge"]], "pinout": ["—"], "rating": 4.5}, {"id": "resistor-kit", "sku": "PROTO-RES-600", "name": "Resistor Kit 600 pcs · 30 values", "category": "Prototyping", "price": 99, "mrp": 149, "voltage": "—", "aliases": "resistor kit 220 ohm 10k assortment", "blurb": "¼W metal-film resistors from 10Ω to 1MΩ, labelled strips. Includes 220Ω and 10kΩ staples.", "compatibility": "¼W rating — fine for LED current limiting and pull-ups, not for power circuits.", "specs": [["Count", "600 pcs"], ["Values", "30 (10Ω–1MΩ)"], ["Tolerance", "±1% metal film"], ["Power", "0.25 W"]], "pinout": ["Axial leads"], "rating": 4.8}];
+var KITS = [{"id": "line-follower", "name": "Line Follower Robot Kit", "tagline": "Everything for a competition-ready line follower, in one tap.", "items": [{"productId": "arduino-nano", "qty": 1}, {"productId": "ir-sensor", "qty": 2}, {"productId": "l298n", "qty": 1}, {"productId": "bo-motor", "qty": 2}, {"productId": "cell-18650", "qty": 2}, {"productId": "jumper-mf", "qty": 1}, {"productId": "breadboard-830", "qty": 1}]}, {"id": "esp32-smart-home", "name": "ESP32 Smart Home Starter", "tagline": "Sense temperature and motion, switch a load, show it on OLED.", "items": [{"productId": "esp32-devkit", "qty": 1}, {"productId": "dht11", "qty": 1}, {"productId": "pir-hcsr501", "qty": 1}, {"productId": "relay-5v", "qty": 1}, {"productId": "oled-096", "qty": 1}, {"productId": "jumper-mf", "qty": 1}, {"productId": "breadboard-830", "qty": 1}]}, {"id": "iot-weather-node", "name": "IoT Weather Node Kit", "tagline": "NodeMCU + DHT11 + OLED: a Wi-Fi weather station for your hostel room.", "items": [{"productId": "nodemcu-esp8266", "qty": 1}, {"productId": "dht11", "qty": 1}, {"productId": "oled-096", "qty": 1}, {"productId": "jumper-mf", "qty": 1}, {"productId": "lipo-1000", "qty": 1}]}];
+var GUIDANCE = [{"id": "guidance-premium", "name": "Guidance Premium", "tagline": "Guidance + kit support + report/PPT + viva prep", "price": 1099, "mrp": 1499, "duration": "Up to 5 sessions over 14 days, till your viva", "whoFor": "One complete plan for your project — from picking the topic and components to a working demo, report, presentation, and viva.", "deliverables": ["Project plan: blocks, circuit approach, and milestones", "Exact component list matched to Suchitra Store stock, with kit bundle support", "Circuit + code guidance step by step, session by session, until the demo works", "Testing & debugging support from photos, screenshots, and demo videos", "Report structure & review: chapters, diagrams, results tables", "PPT flow + slide-by-slide feedback, and mock viva with likely questions"], "popular": true}];
+var FAQS = [{"q": "What is the inaugural offer?", "a": "For our launch, Premium guidance is 25% OFF — ₹1,099 instead of ₹1,499 (you save ₹400). The offer runs for 7 days only, till 31 Dec, including on Kit + Guidance bundles. Book on WhatsApp during the offer period to lock the ₹1,099 price; after that, Premium returns to ₹1,499."}, {"q": "How does guidance happen — online or at the store?", "a": "Mostly on WhatsApp chat/call, so you can send photos of your wiring, screenshots of errors, and short videos of your demo. If you're near Suchitra, we can also plan an in-person session at the store."}, {"q": "Do I need to buy components from Beastnode?", "a": "No. Guidance works with parts you already have. If you do need parts, we match the component list to Suchitra Store stock and can deliver a full kit in ~20 minutes inside our zone — that's the Kit + Guidance bundle."}, {"q": "Will you make my whole project / report for me?", "a": "No — and that's for your own good in the viva. We teach you how your project works, guide the circuit and code, and review your report/PPT structure. You build and write it, so you can explain every part confidently."}, {"q": "How do I pay?", "a": "UPI on WhatsApp to confirm your slot (50–100% advance for guidance). Components ordered on WhatsApp are paid by UPI or cash on delivery."}, {"q": "My deadline is very close. Can you still help?", "a": "Message us on WhatsApp with your topic and deadline first. If Premium guidance can unblock you in time, we'll say so honestly; if it's too tight, we'll tell you that too instead of taking your money."}, {"q": "What does Premium guidance include?", "a": "Premium is our one complete plan — ₹1,099 with the 25% inaugural offer for 7 days only, till 31 Dec (regular price ₹1,499): project plan and component list, circuit + code guidance till your demo works, kit bundle support, report/PPT review, and mock viva prep — up to 5 sessions over 14 days. WhatsApp us your topic and deadline and we'll confirm your slot."}];
+
+var byId = {};
+PRODUCTS.forEach(function(p){ byId[p.id] = p; });
+var guideById = {};
+GUIDANCE.forEach(function(g){ guideById[g.id] = g; });
+
+var cart = {}; /* id -> qty ; guidance ids included */
+var activeCat = "All";
+var query = "";
+
+var GENERAL_MSG = "Hi Beastnode! I need help with:\n1) Components  2) Project kit  3) Project guidance\n\nMy project/topic: \nMy deadline: ";
+document.querySelectorAll("[data-wa='general']").forEach(function(a){ a.href = waLink(GENERAL_MSG); });
+
+var toastTimer = null;
+function toast(msg){
+  var t = document.getElementById("toast");
+  t.textContent = msg; t.classList.add("show");
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(function(){ t.classList.remove("show"); }, 2400);
+}
+
+function cartQty(id){ return cart[id] || 0; }
+function cartCountTotal(){
+  var n = 0; for (var k in cart) n += cart[k]; return n;
+}
+function totals(){
+  var parts = 0, guide = 0;
+  for (var id in cart){
+    if (byId[id]) parts += byId[id].price * cart[id];
+    else if (guideById[id]) guide += guideById[id].price * cart[id];
+  }
+  var delivery = parts === 0 ? 0 : (parts >= 299 ? 0 : 25);
+  return { parts: parts, guide: guide, subtotal: parts + guide, delivery: delivery, total: parts + guide + delivery };
+}
+function setQty(id, qty, silent){
+  if (qty <= 0) delete cart[id]; else cart[id] = qty;
+  renderGrid(); renderCart();
+  if (!silent && qty > 0){
+    var name = byId[id] ? byId[id].name : guideById[id].name;
+    toast("Added · " + name);
+  }
+}
+
+/* ---------- shop ---------- */
+var cats = ["All"];
+PRODUCTS.forEach(function(p){ if (cats.indexOf(p.category) < 0) cats.push(p.category); });
+var chipsEl = document.getElementById("chips");
+chipsEl.innerHTML = cats.map(function(c){
+  return '<button class="chip" data-cat="' + esc(c) + '" aria-pressed="' + (c === activeCat) + '">' + esc(c) + "</button>";
+}).join("");
+chipsEl.addEventListener("click", function(e){
+  var b = e.target.closest("[data-cat]"); if (!b) return;
+  activeCat = b.getAttribute("data-cat");
+  chipsEl.querySelectorAll(".chip").forEach(function(ch){
+    ch.setAttribute("aria-pressed", String(ch.getAttribute("data-cat") === activeCat));
+  });
+  renderGrid();
+});
+document.getElementById("q").addEventListener("input", function(e){
+  query = e.target.value.trim().toLowerCase(); renderGrid();
+});
+
+function stepperHtml(id){
+  return '<div class="stepper" aria-label="Quantity">' +
+    '<button data-act="dec" data-id="' + id + '" aria-label="Decrease quantity">−</button>' +
+    '<span class="q">' + cartQty(id) + "</span>" +
+    '<button data-act="inc" data-id="' + id + '" aria-label="Increase quantity">+</button></div>';
+}
+function cardHtml(p){
+  var off = Math.round((1 - p.price / p.mrp) * 100);
+  var q = cartQty(p.id);
+  return '<article class="card">' +
+    '<button class="ph" data-act="view" data-id="' + p.id + '" aria-label="View ' + esc(p.name) + ' details">' +
+      '<img src="assets/products/' + p.id + '.jpg" alt="' + esc(p.name) + '" loading="lazy">' +
+      (off > 0 ? '<span class="save">Save ' + off + "%</span>" : "") +
+    "</button>" +
+    '<div class="bd">' +
+      '<span class="cat">' + esc(p.category) + "</span>" +
+      "<h3>" + esc(p.name) + "</h3>" +
+      '<p class="blurb">' + esc(p.blurb) + "</p>" +
+      '<div class="meta"><span class="star">★ ' + p.rating.toFixed(1) + "</span>" +
+        (p.voltage && p.voltage !== "—" ? "<span>" + esc(p.voltage) + "</span>" : "") +
+        "<span>In stock</span></div>" +
+      '<div class="price-row"><span class="price">' + inr(p.price) + '</span><span class="mrp">' + inr(p.mrp) + "</span></div>" +
+      '<div class="actions">' +
+        (q > 0 ? stepperHtml(p.id) : '<button class="btn btn-grad btn-sm" data-act="add" data-id="' + p.id + '">Add to cart</button>') +
+        '<button class="btn btn-ghost btn-sm" data-act="view" data-id="' + p.id + '">Details</button>' +
+      "</div>" +
+    "</div></article>";
+}
+function renderGrid(){
+  var list = PRODUCTS.filter(function(p){
+    if (activeCat !== "All" && p.category !== activeCat) return false;
+    if (!query) return true;
+    var hay = (p.name + " " + p.category + " " + p.aliases + " " + p.blurb).toLowerCase();
+    return query.split(/\s+/).every(function(w){ return hay.indexOf(w) >= 0; });
+  });
+  document.getElementById("grid").innerHTML = list.map(cardHtml).join("");
+  document.getElementById("noResults").hidden = list.length > 0;
+}
+
+/* ---------- kits ---------- */
+function kitTotals(kit){
+  var price = 0, mrp = 0;
+  kit.items.forEach(function(it){ price += byId[it.productId].price * it.qty; mrp += byId[it.productId].mrp * it.qty; });
+  return { price: price, mrp: mrp };
+}
+document.getElementById("kitGrid").innerHTML = KITS.map(function(kit){
+  var t = kitTotals(kit);
+  var parts = kit.items.reduce(function(s, it){ return s + it.qty; }, 0);
+  var thumbs = kit.items.slice(0, 4).map(function(it){
+    return '<img src="assets/products/' + it.productId + '.jpg" alt="' + esc(byId[it.productId].name) + '" loading="lazy">';
+  }).join("");
+  var lis = kit.items.map(function(it){
+    var p = byId[it.productId];
+    return "<li><span><b>" + it.qty + " ×</b> " + esc(p.name) + "</span><span>" + inr(p.price * it.qty) + "</span></li>";
+  }).join("");
+  return '<article class="kit"><h3>' + esc(kit.name) + '</h3><p class="tag">' + esc(kit.tagline) + "</p>" +
+    '<div class="thumbs">' + thumbs + "</div><ul>" + lis + "</ul>" +
+    '<div class="price-row"><span class="price">' + inr(t.price) + '</span><span class="mrp">' + inr(t.mrp) + '</span>' +
+    '<span style="color:var(--lime);font-weight:750;font-size:.88rem">' + parts + " parts · save " + inr(t.mrp - t.price) + "</span></div>" +
+    '<div class="actions">' +
+      '<button class="btn btn-grad" data-act="kit" data-id="' + kit.id + '">Add full kit to cart</button>' +
+      '<button class="btn btn-ghost" data-act="bundle" data-id="' + kit.id + '">Kit + Guidance bundle · ' + inr(t.price + guideById["guidance-premium"].price) + "</button>" +
+      '<p class="bundle-note">🎉 Bundle includes Premium guidance at inaugural <b style="color:var(--lime)">₹1,099</b> (25% OFF, was ₹1,499) · 7 days only, till 31 Dec · no delivery fee on guidance</p>' +
+    "</div></article>";
+}).join("");
+
+/* ---------- guidance ---------- */
+function guidanceMsg(g, name, topic, deadline){
+  var lines = ["Hi Beastnode! I want to book " + g.name + " at the inaugural offer price " + inr(g.price) + " (25% OFF, was " + inr(g.mrp) + ", 7 days only till 31 Dec) — " + g.tagline + "."];
+  if (name) lines.push("Name: " + name);
+  lines.push("Project topic: " + (topic || "(I'll share details)"));
+  if (deadline) lines.push("Deadline: " + deadline);
+  lines.push("", "Please confirm my slot and UPI payment details.");
+  return lines.join("\n");
+}
+document.getElementById("guideGrid").innerHTML = GUIDANCE.map(function(g){
+  return '<article class="guide' + (g.popular ? " pop" : "") + '">' +
+    (g.popular ? '<span class="pop-tag">🎉 Inaugural Offer · 25% OFF · till 31 Dec</span>' : "") +
+    "<h3>" + esc(g.name) + '</h3><p class="tag">' + esc(g.tagline) + "</p>" +
+    '<div class="gprice-row"><span class="gprice">' + inr(g.price) + '</span>' +
+      '<span class="gwas">' + inr(g.mrp) + '</span>' +
+      '<span class="save-pill">Save ' + inr(g.mrp - g.price) + ' (25% OFF)</span></div>' +
+    '<div class="dur">' + esc(g.duration) + "</div>" +
+    '<p class="offer-note">⏳ <b>7 days only — till 31 Dec.</b> Book during the inaugural offer to lock ₹1,099 — Premium returns to ₹1,499 after 31 Dec.</p>' +
+    '<p class="who">' + esc(g.whoFor) + "</p>" +
+    "<ul>" + g.deliverables.map(function(d){ return "<li>" + esc(d) + "</li>"; }).join("") + "</ul>" +
+    '<div class="actions">' +
+      '<a class="btn btn-wa" target="_blank" rel="noopener" href="' + waLink(guidanceMsg(g)) + '">Book on WhatsApp</a>' +
+      '<button class="btn btn-ghost btn-sm" data-act="add" data-id="' + g.id + '">Add to cart with components</button>' +
+    "</div></article>";
+}).join("");
+
+document.getElementById("faqList").innerHTML = FAQS.map(function(f){
+  return "<details><summary>" + esc(f.q) + "</summary><p>" + esc(f.a) + "</p></details>";
+}).join("");
+
+document.getElementById("bookForm").addEventListener("submit", function(e){
+  e.preventDefault();
+  var g = guideById[document.getElementById("bkPkg").value];
+  var name = document.getElementById("bkName").value.trim();
+  var topic = document.getElementById("bkTopic").value.trim();
+  var dl = document.getElementById("bkDeadline").value;
+  var dlText = "";
+  if (dl){
+    var d = new Date(dl + "T00:00:00");
+    dlText = d.toLocaleDateString("en-IN", { day: "numeric", month: "short", year: "numeric" });
+  }
+  window.open(waLink(guidanceMsg(g, name, topic, dlText)), "_blank", "noopener");
+});
+
+/* ---------- product modal ---------- */
+var modal = document.getElementById("productModal");
+var scrim = document.getElementById("scrim");
+function openProduct(id){
+  var p = byId[id]; if (!p) return;
+  var q = cartQty(id);
+  document.getElementById("modalSheet").innerHTML =
+    '<div style="display:flex;justify-content:space-between;align-items:start;gap:12px">' +
+      '<div><span class="cat">' + esc(p.category) + "</span><h3 style=\"margin:4px 0;font-size:1.3rem\">" + esc(p.name) + "</h3>" +
+      '<div class="meta"><span class="star">★ ' + p.rating.toFixed(1) + "</span>" +
+      (p.voltage && p.voltage !== "—" ? "<span>" + esc(p.voltage) + "</span>" : "") + "<span>SKU " + esc(p.sku) + "</span></div></div>" +
+      '<button class="xbtn" data-act="closeModal" aria-label="Close details">✕</button></div>' +
+    '<img class="hero-img" src="assets/products/' + p.id + '.jpg" alt="' + esc(p.name) + '" style="margin-top:14px">' +
+    "<p style=\"color:var(--mut)\">" + esc(p.blurb) + "</p>" +
+    '<table class="spec">' + p.specs.map(function(s){
+      return "<tr><td>" + esc(s[0]) + "</td><td>" + esc(s[1]) + "</td></tr>";
+    }).join("") + "</table>" +
+    (p.pinout && p.pinout.length && p.pinout[0] !== "—"
+      ? '<div style="font-weight:700;margin-top:6px">Pinout</div><div class="pins">' +
+        p.pinout.map(function(pin){ return "<span>" + esc(pin) + "</span>"; }).join("") + "</div>" : "") +
+    '<div class="note">⚠ ' + esc(p.compatibility) + "</div>" +
+    '<div class="price-row" style="margin-top:16px"><span class="price">' + inr(p.price) + '</span><span class="mrp">' + inr(p.mrp) + "</span></div>" +
+    '<div style="display:flex;gap:10px;margin-top:12px;flex-wrap:wrap">' +
+      (q > 0 ? stepperHtml(p.id) : '<button class="btn btn-grad" data-act="add" data-id="' + p.id + '">Add to cart</button>') +
+      '<a class="btn btn-wa" target="_blank" rel="noopener" href="' +
+        waLink("Hi Beastnode! I want to order: " + p.name + " (" + inr(p.price) + "). Please confirm availability and delivery to my area.") +
+        '">Order on WhatsApp</a>' +
+    "</div>";
+  modal.classList.add("open"); scrim.classList.add("open");
+}
+function closeModal(){ modal.classList.remove("open"); if (!drawer.classList.contains("open")) scrim.classList.remove("open"); }
+modal.addEventListener("click", function(e){ if (e.target === modal) closeModal(); });
+
+/* ---------- cart drawer ---------- */
+var drawer = document.getElementById("cartDrawer");
+function openCart(){ drawer.classList.add("open"); scrim.classList.add("open"); drawer.setAttribute("aria-hidden", "false"); }
+function closeCart(){ drawer.classList.remove("open"); drawer.setAttribute("aria-hidden", "true"); if (!modal.classList.contains("open")) scrim.classList.remove("open"); }
+document.getElementById("openCart").addEventListener("click", openCart);
+document.getElementById("closeCart").addEventListener("click", closeCart);
+scrim.addEventListener("click", function(){ closeCart(); closeModal(); });
+document.addEventListener("keydown", function(e){ if (e.key === "Escape"){ closeCart(); closeModal(); } });
+["emptyShop", "emptyKits"].forEach(function(id){
+  document.getElementById(id).addEventListener("click", closeCart);
+});
+
+function renderCart(){
+  var ids = Object.keys(cart);
+  var count = cartCountTotal();
+  var badge = document.getElementById("cartCount");
+  badge.textContent = count; badge.hidden = count === 0;
+  document.getElementById("cartEmpty").hidden = ids.length > 0;
+  document.getElementById("cartSummary").hidden = ids.length === 0;
+  document.getElementById("cartFoot").hidden = ids.length === 0;
+  document.getElementById("cartLines").innerHTML = ids.map(function(id){
+    var isGuide = !!guideById[id];
+    var item = isGuide ? guideById[id] : byId[id];
+    var thumb = isGuide
+      ? '<div class="gimg" aria-hidden="true">🎓</div>'
+      : '<img src="assets/products/' + id + '.jpg" alt="">';
+    return '<div class="line">' + thumb +
+      '<div><div class="nm">' + esc(item.name) + (isGuide ? " · guidance" : "") + '</div>' +
+      '<div class="pr">' + inr(item.price) + " each" + (isGuide ? ' · <span style="color:var(--lime);font-weight:750">25% inaugural OFF</span> (was ' + inr(item.mrp) + ")" : "") + "</div>" +
+      '<button class="rm" data-act="remove" data-id="' + id + '">Remove</button></div>' +
+      '<div class="right"><span class="amt">' + inr(item.price * cart[id]) + "</span>" + stepperHtml(id) + "</div></div>";
+  }).join("");
+  var t = totals();
+  document.getElementById("tSub").textContent = inr(t.subtotal);
+  document.getElementById("tDel").textContent = t.parts === 0 ? "No delivery (guidance only)" : (t.delivery === 0 ? "FREE" : inr(t.delivery));
+  document.getElementById("tGrand").textContent = inr(t.total);
+  var bar = document.getElementById("freeBar");
+  if (t.parts === 0) bar.innerHTML = "Guidance is delivered on <b>WhatsApp/call</b> — no delivery fee.";
+  else if (t.delivery === 0) bar.innerHTML = "🎉 You unlocked <b>FREE delivery</b> (~20 min from Suchitra Store).";
+  else bar.innerHTML = "Add <b>" + inr(299 - t.parts) + "</b> more of components for <b>FREE delivery</b> (else ₹25).";
+}
+
+document.getElementById("clearCart").addEventListener("click", function(){
+  cart = {}; renderGrid(); renderCart(); toast("Cart cleared");
+});
+
+document.getElementById("sendOrder").addEventListener("click", function(){
+  var ids = Object.keys(cart);
+  if (!ids.length) return;
+  var t = totals();
+  var lines = ["Hi Beastnode! I want to order:", ""];
+  ids.forEach(function(id){
+    var item = guideById[id] || byId[id];
+    lines.push("• " + cart[id] + " × " + item.name + (guideById[id] ? " (project guidance, 25% inaugural offer — was " + inr(item.mrp) + ")" : "") + " — " + inr(item.price * cart[id]));
+  });
+  if (t.parts > 0) lines.push("Delivery: " + (t.delivery === 0 ? "FREE" : inr(t.delivery)));
+  lines.push("Total: " + inr(t.total), "");
+  var name = document.getElementById("ordName").value.trim();
+  var phone = document.getElementById("ordPhone").value.trim();
+  var area = document.getElementById("ordArea").value;
+  var addr = document.getElementById("ordAddr").value.trim();
+  if (name) lines.push("Name: " + name);
+  if (phone) lines.push("Phone: " + phone);
+  if (t.parts > 0) lines.push("Area: " + area);
+  if (addr) lines.push("Address: " + addr);
+  lines.push("", "Please confirm availability and payment details. Thank you!");
+  window.open(waLink(lines.join("\n")), "_blank", "noopener");
+});
+
+/* ---------- global actions ---------- */
+document.addEventListener("click", function(e){
+  var b = e.target.closest("[data-act]"); if (!b) return;
+  var act = b.getAttribute("data-act"), id = b.getAttribute("data-id");
+  if (act === "add") setQty(id, cartQty(id) + 1);
+  else if (act === "inc") setQty(id, cartQty(id) + 1, true);
+  else if (act === "dec") setQty(id, cartQty(id) - 1, true);
+  else if (act === "remove") setQty(id, 0, true);
+  else if (act === "view") openProduct(id);
+  else if (act === "closeModal") closeModal();
+  else if (act === "kit" || act === "bundle"){
+    var kit = KITS.filter(function(k){ return k.id === id; })[0];
+    kit.items.forEach(function(it){ cart[it.productId] = cartQty(it.productId) + it.qty; });
+    if (act === "bundle") cart["guidance-premium"] = Math.max(1, cartQty("guidance-premium"));
+    renderGrid(); renderCart();
+    toast(act === "bundle" ? "Kit + Premium guidance added" : kit.name + " added");
+    openCart();
+  }
+  if ((act === "add" || act === "inc" || act === "dec") && modal.classList.contains("open")) openProduct(id);
+});
+
+renderGrid();
+renderCart();
+
+</script>
+</body>
+</html>
